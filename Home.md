@@ -18,17 +18,25 @@ Welcome to the only resource (under construction) you'll need to learn Spock, an
       * Traits
   * Features
     * Setup (setup:)
+      * Block Limitations
     * Test 
       * Action Driven (expect:)
+        * Block Limitations
       * State Driven (when: then:)
+        * Block Limitations
       * Assertions
       * Exceptions
-      * 
-      * 
     * Cleanup (cleanup:)
+      * Block Limitations
     * Parameters (where:)
+      * Block Limitations
+  * Reducing Interdependencies 
+    * Stubs
+    * Mocks
+    * Spies
 * Groovy
   * Objects
-    * Maps
+    * GString
+    * Map
   * Traits
 * Annotations
