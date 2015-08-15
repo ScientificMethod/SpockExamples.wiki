@@ -17,18 +17,18 @@
       * Traits
   * Features
     * Setup (setup:)
-      * Block Limitations
+      * Limitations
     * Test 
       * Action Driven (expect:)
-        * Block Limitations
+        * Limitations
       * State Driven (when: then:)
-        * Block Limitations
+        * Limitations
       * Assertions
       * Exceptions
     * Cleanup (cleanup:)
-      * Block Limitations
+      * Limitations
     * Parameters (where:)
-      * Block Limitations
+      * Limitations
   * Spock Annotations
     * @FailsWith
     * @Shared
