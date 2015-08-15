@@ -9,9 +9,9 @@
     * [setup()](Specification-Class#setup-anchor)
     * [cleanup()](Specification-Class#cleanup-anchor)
   * [Reusing Code](https://github.com/ScientificMethod/SpockExamples/wiki/Reusing-Code)
-    * Within a Feature
-    * Within a Spec Class
-    * Within a Package
+    * [Feature](Reusing-Code#feature-anchor)
+    * [Spec Class](Reusing-Code#spec-class-anchor)
+    * [Package](Reusing-Code#package-anchor)
   * [Feature](Feature#feature-anchor)  
     * [Setup](Feature#setup-anchor)  
     * [Test](Feature#test-anchor)  
