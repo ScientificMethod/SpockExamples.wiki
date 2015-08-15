@@ -1,20 +1,17 @@
-* Quick Start
+* [Quick Start](https://github.com/ScientificMethod/SpockExamples/wiki/Quick-Start)
 * Unit Testing
   * Junit
   * Spock
-* The Spec class
+* [The Spec class](https://github.com/ScientificMethod/SpockExamples/wiki/Specification-Class)
   * Methods
     * setupSpec()
     * cleanupSpec()
     * setup()
     * cleanup()
-  * Reusing Code
+  * [Reusing Code](https://github.com/ScientificMethod/SpockExamples/wiki/Reusing-Code)
     * Within a Feature
-      * Closures
     * Within a Spec Class
-      * Private Methods
     * Within a Package
-      * Traits
   * Features
     * Setup (setup:)
       * Limitations
