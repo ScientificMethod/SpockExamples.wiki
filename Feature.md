@@ -1,13 +1,3 @@
-  [Feature](Feature#feature-anchor)  
-    [Setup](Feature#setup-anchor)  
-    [Test](Feature#test-anchor)  
-      [expect:](Feature#expect-anchor)  
-      [when:/then:](Feature#when-then-anchor)  
-    [Cleanup](Feature#cleanup-anchor)  
-    [Parameterize](Feature#parameterize-anchor)  
-    [Assertions](Feature#assertions-anchor)  
-    [Exceptions](Feature#exceptions-anchor)  
-
 ## [Feature](#feature-anchor)  
 ### [Setup](#setup-anchor)  
 #### setup:  
