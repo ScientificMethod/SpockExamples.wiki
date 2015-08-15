@@ -3,11 +3,11 @@
   * Junit
   * Spock
 * [The Spec class](https://github.com/ScientificMethod/SpockExamples/wiki/Specification-Class)
-  * Methods
-    * setupSpec()
-    * cleanupSpec()
-    * setup()
-    * cleanup()
+  * [Methods](Specification-Class#Methods-anchor)
+    * [setupSpec()](Specification-Class#setupSpec-anchor)
+    * [cleanupSpec()](Specification-Class#cleanupSpec-anchor)
+    * [setup()](Specification-Class#setup-anchor)
+    * [cleanup()](Specification-Class#cleanup-anchor)
   * [Reusing Code](https://github.com/ScientificMethod/SpockExamples/wiki/Reusing-Code)
     * Within a Feature
     * Within a Spec Class
