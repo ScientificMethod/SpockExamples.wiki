@@ -12,20 +12,15 @@
     * Within a Feature
     * Within a Spec Class
     * Within a Package
-  * Features
-    * Setup (setup:)
-      * Limitations
-    * Test 
-      * Action Driven (expect:)
-        * Limitations
-      * State Driven (when: then:)
-        * Limitations
-      * Assertions
-      * Exceptions
-    * Cleanup (cleanup:)
-      * Limitations
-    * Parameters (where:)
-      * Limitations
+  * [Feature](Feature#feature-anchor)  
+    * [Setup](Feature#setup-anchor)  
+    * [Test](Feature#test-anchor)  
+      * [expect:](Feature#expect-anchor)
+      * [when:/then:](Feature#when-then-anchor)
+    * [Cleanup](Feature#cleanup-anchor)
+    * [Parameterize](Feature#parameterize-anchor)
+    * [Assertions](Feature#assertions-anchor)
+    * [Exceptions](Feature#exceptions-anchor)
   * Spock Annotations
     * @FailsWith
     * @Shared
