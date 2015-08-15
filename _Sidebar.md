@@ -21,15 +21,10 @@
     * [Parameterize](Feature#parameterize-anchor)
     * [Assertions](Feature#assertions-anchor)
     * [Exceptions](Feature#exceptions-anchor)
-  * Spock Annotations
-    * @FailsWith
-    * @Shared
-    * @Unroll
-    * @Use
-    * @AutoCleanup
-    * @Timeout
-    * Test Skipping Annotations
-    * Documentation Annotations
+  * [Spock Annotations](Annotations#spock-annotation-anchor)  
+    * [Tools](Annotations#tools-anchor)  
+    * [Test Selection](Annotations#test-selection-anchor)  
+    * [SpockDoc](Annotations#spock-doc-anchor)  
   * Reducing Interdependencies 
     * Stubs
     * Mocks
