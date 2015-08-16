@@ -1,17 +1,17 @@
-## [Feature](#feature-anchor)  
-### [Setup](#setup-anchor)  
+## [Feature](#feature)  
+### [Setup](#setup)  
 #### setup:  
 #### Limitations  
-### [Test](#test-anchor)  
-#### [Expect:](#expect-anchor)  
+### [Test](#test)  
+#### [Expect:](#expect)  
 #### Limitations  
-#### [When: / Then:](#when-then-anchor)  
+#### [When: / Then:](#when-then)  
 #### Limitations  
-### [Cleanup](#cleanup-anchor)  
+### [Cleanup](#cleanup)  
 #### cleanup:  
 #### Limitations  
-### [Parameterize](#parameterize-anchor)  
+### [Parameterize](#parameterize)  
 #### where:  
 #### Limitations
-### [Assertions](#assertions-anchor)  
-### [Exceptions](#exceptions-anchor)  
+### [Assertions](#assertions)  
+### [Exceptions](#exceptions)  
