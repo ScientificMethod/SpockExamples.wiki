@@ -1,9 +1,9 @@
-## [Methods](#methods-anchor) 
+## [Methods](#methods) 
 
-### [setupSpec](#cleanup-anchor)
+### [setupSpec](#cleanup)
 
-### [cleanupSpec](#cleanupSpec-anchor)
+### [cleanupSpec](#cleanupSpec)
 
-### [setup](#setup-anchor)
+### [setup](#setup)
 
-### [cleanup](#cleanup-anchor)
+### [cleanup](#cleanup)
