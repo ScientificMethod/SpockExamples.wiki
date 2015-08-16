@@ -1,6 +1,6 @@
-[Spock Annotations](#spock-annotations-anchor) 
+[Spock Annotations](#spock-annotations) 
 
-## [Tools](#tools-anchor) 
+## [Tools](#tools) 
 #### @FailsWith  
 #### @Shared  
 #### @Unroll  
@@ -8,6 +8,6 @@
 #### @AutoCleanup  
 #### @Timeout  
 
-## [Test Selection](#test-selection-anchor) 
-## [SpockDoc](#spock-doc-anchor) 
+## [Test Selection](#test-selection) 
+## [SpockDoc](#spockdoc) 
 Note: SpockDoc is not the name of these annotations, but I think it's catchy.  These annotations have no functional use beyond documentation.  That being said, documenting your unit tests is vital as they can persist for extended periods of time without maintenance or upkeep.
