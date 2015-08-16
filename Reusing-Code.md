@@ -1,3 +1,3 @@
-## [Feature](#feature-anchor)  
-## [Spec Class](#spec-class-anchor)  
-## [Package](#package-anchor)  
+## [Feature](#feature)  
+## [Spec Class](#spec-class)  
+## [Package](#package)  
