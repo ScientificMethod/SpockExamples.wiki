@@ -3,7 +3,7 @@
   * Junit
   * Spock
 * [The Spec class](Specification-Class)
-  * [Methods](Specification-Class#Methods-anchor)
+  * [Methods](Specification-Class#Methods)
     * [setupSpec()](Specification-Class#setupSpec)
     * [cleanupSpec()](Specification-Class#cleanupSpec)
     * [setup()](Specification-Class#setup)
@@ -24,7 +24,7 @@
   * [Spock Annotations](Annotations#spock-annotation)  
     * [Tools](Annotations#tools)  
     * [Test Selection](Annotations#test-selection)  
-    * [SpockDoc](Annotations#spock-doc)  
+    * [SpockDoc](Annotations#spockdoc)  
   * Reducing Interdependencies 
     * Stubs
     * Mocks
