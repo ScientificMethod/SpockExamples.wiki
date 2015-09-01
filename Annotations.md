@@ -47,5 +47,50 @@ Most useful for functional tests involving external services and data sources. C
 `@Timeout(value = 500, unit = MILLISECONDS)`
 
 ## [Test Selection](#test-selection) 
+#### @Ignore  
+Any Spock feature with this annotation will not be run.
+
+#### @IgnoreRest  
+If this annotation exists in a Spec Class only the features with this annotation will be run
+
+#### @IgnoreIf  
+This annotation will not be run if its closure evaluates to true. It can access java system properties, your java version, and environment variables.  It can't be used to dynamically determine which tests to run.  
+`@IgnoreIf({myStaticBoolean})`
+
+#### @Requires  
+The inverse of @IgnoreIf, will run when it's closure evaluates true under Groovy truth.  
+`@Requires({myStaticBoolean})`
+
 ## [SpockDoc](#spockdoc) 
 Note: SpockDoc is not the name of these annotations, but I think it's catchy.  These annotations have no functional use beyond documentation.  That being said, documenting your unit tests is vital as they can persist for extended periods of time without maintenance or upkeep.
+
+#### @Title
+Intended to provide an easier read title for the Spec Class.  
+
+    @Title("This class tests this other class")  
+    class myClassForTestingThisOtherClass extends Specification {
+
+#### @Narrative  
+Intended to provide a description of the Spec Class
+
+    @Narrative("""
+    This is a 
+    multi-line description
+    of my class.
+    
+    Written by Alex""")
+    class myClass() extends Specification {
+    
+#### @Issue  
+Intended to reference an issue in an external tracking system.
+    
+    @Issue("http://my.jira.com/ABCD-4455")
+    class mySpockTest extends Specification {
+        @Issue("http://my.jira.com/ABCD-5577")
+        def "Regression testing this issue because of xyz"() {
+
+#### @Subject  
+Intended to reference classes related to this Spec Class. I use it to explicitly state which class is being tested by this Spec Class. It can also be applied to variables.
+
+    @Subject(Person.class) // Note: .class is implied by groovy and not needed
+    def "This class verifies Person construction"() extends Specification {
