@@ -1,7 +1,5 @@
 * [Quick Start](Quick-Start)
 * [Unit Testing](Unit-Testing)
-  * Junit
-  * Spock
 * [The Spec class](Specification-Class)
   * [Methods](Specification-Class#Methods)
     * [setupSpec()](Specification-Class#setupSpec)
