@@ -12,14 +12,3 @@ Called once, at the beginning of every Feature.
 
 ### [cleanup](#cleanup)  
 Called once, at the end of every Feature.
-
-## [Reusing Code](Reusing-Code)  
-A key trait for any (good) lazy programmer is to avoid re-writing code you've already written.  This page will share some common ways to reuse code in your Spock tests.
-
-## [Features](Feature#feature)  
-This page covers the details of a single Spock test
-
-## [Annotations](Annotations#spock-annotation)  
-This page details all of Spock's annotations. 
-
-## [Mocks](Mocks)  
