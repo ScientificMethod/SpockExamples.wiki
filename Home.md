@@ -6,7 +6,7 @@ Topic Completion ~40%:
   * [Features 60% - example coverage incomplete](Feature#feature)  
     * [Parameterize 60% - wiki needs more details & to bring in more examples from repository](Feature#parameterize)
   * [Spock Annotations 100%](Annotations#spock-annotation)  
-  * Reducing Interdependencies 0%
+  * Interations (stubs/mocks/spies) 0%
   * [Reusing Code 50% - need to share examples](Reusing-Code)
 * Java 0% - Post spock project, place for musings & cool code
 * Groovy 0% - Post spock project, place for musings & cool code
