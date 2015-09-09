@@ -31,4 +31,3 @@
     * GString
     * Map
   * Traits
-* Annotations
