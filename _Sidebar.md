@@ -5,10 +5,6 @@
     * [cleanupSpec()](Specification-Class#cleanupSpec)
     * [setup()](Specification-Class#setup)
     * [cleanup()](Specification-Class#cleanup)
-  * [Reusing Code](Reusing-Code)
-    * [Feature](Reusing-Code#feature)
-    * [Spec Class](Reusing-Code#spec-class)
-    * [Package](Reusing-Code#package)
   * [Feature](Feature#feature)  
     * [Setup](Feature#setup)  
     * [Test](Feature#test)  
@@ -22,10 +18,14 @@
     * [Tools](Annotations#tools)  
     * [Test Selection](Annotations#test-selection)  
     * [SpockDoc](Annotations#spockdoc)  
-  * Reducing Interdependencies 
+  * Interactions
     * Stubs
     * Mocks
     * Spies
+  * [Reusing Code](Reusing-Code)
+    * [Feature](Reusing-Code#feature)
+    * [Spec Class](Reusing-Code#spec-class)
+    * [Package](Reusing-Code#package)
 * Groovy
   * Objects
     * GString
