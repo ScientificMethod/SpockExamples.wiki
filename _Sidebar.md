@@ -18,7 +18,7 @@
     * [Tools](Annotations#tools)  
     * [Test Selection](Annotations#test-selection)  
     * [SpockDoc](Annotations#spockdoc)  
-  * Interactions
+  * [Interactions](Interactions)
     * Stubs
     * Mocks
     * Spies
